@@ -1,74 +1,25 @@
-<p>
-  <img src="./assets/header-cloud.png" alt="Stefan Kabasaj — Software Engineer" width="100%" />
-</p>
+# Stefan Kabasaj
 
-<p>
-  <a href="https://stefankabasaj.me"><strong>Portfolio ↗</strong></a>
-  &nbsp;&nbsp; / &nbsp;&nbsp;
-  <a href="https://github.com/stefankabasaj/Courtly">Featured project</a>
-  &nbsp;&nbsp; / &nbsp;&nbsp;
-  <a href="https://github.com/stefankabasaj?tab=repositories">Repositories</a>
-</p>
+I work mainly with Java, Spring Boot and PostgreSQL, building backend APIs and business applications. I'm also interested in using AI where it solves a specific problem in a product.
 
-<br />
+[Website](https://stefankabasaj.me) · [Courtly](https://github.com/stefankabasaj/Courtly) · [Portfolio source](https://github.com/stefankabasaj/portfolio)
 
-### Backend engineering. Practical AI.
+## What I'm building
 
-I build backend services with **Java and Spring Boot**, with a focus on clear APIs, reliable data flows and code that is easy to maintain. I also explore practical ways to bring AI into business software.
+**[Courtly](https://github.com/stefankabasaj/Courtly)** is a tennis court booking backend. I used to play competitive tennis, including NCAA Division I at Sacramento State, so it's a domain I know well.
 
-My work starts with how a product should behave: who can access it, what happens when requests fail, and how its data stays consistent.
+The project covers court availability, reservations, access control and simulated payments. The more interesting parts are preventing overlapping bookings, handling payment retries and sending booking emails through a separate service.
 
-<br />
+[Code](https://github.com/stefankabasaj/Courtly) · [Design notes](https://github.com/stefankabasaj/Courtly/blob/main/Courtly/docs/decisions.md) · [Local setup](https://github.com/stefankabasaj/Courtly/blob/main/Courtly/docs/local-setup.md)
 
-### Selected work
+## Tools I use
 
-<table>
-  <tr>
-    <td width="60%" valign="top">
-      <p><sub>01 / BACKEND ENGINEERING</sub></p>
-      <h3><a href="https://github.com/stefankabasaj/Courtly">Courtly ↗</a></h3>
-      <p>A tennis court booking API, shaped by my background in competitive tennis.</p>
-      <p>Reservations, role-based access and idempotent payment requests. Kafka booking events feed a separate email service, with Prometheus and Grafana for observability.</p>
-      <p><sub>JAVA 21 &nbsp; / &nbsp; SPRING BOOT &nbsp; / &nbsp; POSTGRESQL</sub></p>
-      <p><a href="https://github.com/stefankabasaj/Courtly"><strong>Explore project ↗</strong></a> &nbsp; · &nbsp; <a href="https://github.com/stefankabasaj/Courtly/blob/main/Courtly/docs/decisions.md">Design decisions</a></p>
-    </td>
-    <td width="40%" valign="top">
-      <p><sub>02 / PERSONAL WEBSITE</sub></p>
-      <h3><a href="https://stefankabasaj.me">Portfolio ↗</a></h3>
-      <p>My software work, selected projects and background in one place.</p>
-      <p>A direct introduction to what I build and how to get in touch.</p>
-      <p><sub>PROJECTS &nbsp; / &nbsp; BACKGROUND &nbsp; / &nbsp; CONTACT</sub></p>
-      <p><a href="https://stefankabasaj.me"><strong>Visit website ↗</strong></a> &nbsp; · &nbsp; <a href="https://github.com/stefankabasaj/portfolio">Source</a></p>
-    </td>
-  </tr>
-</table>
+Java · Spring Boot · Spring Security · PostgreSQL · Flyway · Redis · Kafka · Docker · Maven · JUnit
 
-<br />
+I also work with TypeScript and Next.js when a project needs a frontend.
 
-### Toolkit
+## A little background
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,spring,postgres,redis,kafka,docker&amp;theme=dark" alt="Java, Spring Boot, PostgreSQL, Redis, Kafka and Docker" width="288" />
-</p>
+Alongside software, I'm finishing my degree at the University of Memphis, with concentrations in Business and Information Technology. Tennis is still a big part of my life.
 
-| Area | Technologies |
-| :--- | :--- |
-| Backend | Java 21, Spring Boot, Spring Security, REST APIs |
-| Data & messaging | PostgreSQL, Flyway, Redis, Kafka |
-| Delivery & observability | Docker, Prometheus, Grafana |
-| Testing & development | JUnit 5, Mockito, Git, Maven, Postman |
-
-<br />
-
-### Beyond the code
-
-Former **NCAA Division I tennis player at Sacramento State**, now studying **Business and Information Technology at the University of Memphis**. Courtly connects those two parts of my background: competitive sport and software engineering.
-
-<br />
-
----
-
-<p>
-  <strong>Have a project in mind?</strong><br />
-  <a href="https://stefankabasaj.me">Explore my work and get in touch ↗</a>
-</p>
+You can find more about my work and how to contact me at [stefankabasaj.me](https://stefankabasaj.me).
