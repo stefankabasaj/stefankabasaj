@@ -2,7 +2,7 @@
 
 I work mainly with Java, Spring Boot and PostgreSQL, building backend APIs and business applications. I'm also interested in using AI where it solves a specific problem in a product.
 
-[Website](https://stefankabasaj.me) · [Courtly](https://github.com/stefankabasaj/Courtly) · [Portfolio source](https://github.com/stefankabasaj/portfolio)
+[Website](https://stefankabasaj.me) · [Courtly](https://github.com/stefankabasaj/Courtly) · [White Cat OS](https://github.com/stefankabasaj/White-Cat) · [Portfolio source](https://github.com/stefankabasaj/portfolio)
 
 ## What I'm building
 
@@ -11,6 +11,12 @@ I work mainly with Java, Spring Boot and PostgreSQL, building backend APIs and b
 The project covers court availability, reservations, access control and simulated payments. The more interesting parts are preventing overlapping bookings, handling payment retries and sending booking emails through a separate service.
 
 [Code](https://github.com/stefankabasaj/Courtly) · [Design notes](https://github.com/stefankabasaj/Courtly/blob/main/Courtly/docs/decisions.md) · [Local setup](https://github.com/stefankabasaj/Courtly/blob/main/Courtly/docs/local-setup.md)
+
+**[White Cat OS](https://github.com/stefankabasaj/White-Cat)** is a business management application for agencies and consultancies. It combines CRM, projects, invoices and an AI workspace that proposes tasks for manual approval.
+
+The backend uses Spring Boot and PostgreSQL, with tenant-scoped persistence, role-based access and automated integration tests. The frontend uses Next.js and TypeScript. The application is still in development.
+
+[Code and architecture](https://github.com/stefankabasaj/White-Cat) · [Development status](https://github.com/stefankabasaj/White-Cat/blob/HEAD/docs/STATUS.md)
 
 ## Tools I use
 
