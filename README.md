@@ -1,31 +1,27 @@
 # Stefan Kabasaj
 
-I build backend APIs and business applications, mainly with Java, Spring Boot and PostgreSQL. I also work with AI integrations and TypeScript when a project calls for them.
+Backend engineer working with Java, Spring Boot and PostgreSQL. My public projects cover two domains: tennis reservations and business operations.
 
-[Website](https://stefankabasaj.me) · [Courtly](https://github.com/stefankabasaj/Courtly) · [White Cat OS](https://github.com/stefankabasaj/White-Cat) · [Portfolio source](https://github.com/stefankabasaj/portfolio)
+[Portfolio](https://stefankabasaj.me) · [GitHub repositories](https://github.com/stefankabasaj?tab=repositories)
 
-## What I'm building
+## Projects
 
-**[Courtly](https://github.com/stefankabasaj/Courtly)** is a tennis court booking backend. I used to play competitive tennis, including NCAA Division I at Sacramento State, so it's a domain I know well.
+### [Courtly](https://github.com/stefankabasaj/Courtly)
 
-The project covers court availability, reservations, access control and simulated payments. It focuses on preventing double bookings, handling concurrent payment retries and delivering booking emails through a separate service.
+A tennis court booking API built around a domain I know from competitive tennis. PostgreSQL exclusion constraints prevent overlapping reservations; row locks serialize simulated payment attempts. A transactional outbox sends booking events to Kafka, and a separate service delivers notification emails.
 
-[Architecture](https://github.com/stefankabasaj/Courtly/blob/main/Courtly/docs/architecture.md) · [Design notes](https://github.com/stefankabasaj/Courtly/blob/main/Courtly/docs/decisions.md) · [Local setup](https://github.com/stefankabasaj/Courtly/blob/main/Courtly/docs/local-setup.md)
+[Architecture](https://github.com/stefankabasaj/Courtly/blob/main/Courtly/docs/architecture.md) · [Database model](https://github.com/stefankabasaj/Courtly/blob/main/Courtly/docs/database.md) · [CI](https://github.com/stefankabasaj/Courtly/actions)
 
-**[White Cat OS](https://github.com/stefankabasaj/White-Cat)** is a business management application for agencies and consultancies. It combines CRM, projects, invoices and an AI workspace that proposes tasks for manual approval.
+### [White Cat OS](https://github.com/stefankabasaj/White-Cat)
 
-The backend uses Spring Boot and PostgreSQL, with tenant-scoped persistence, role-based access and automated integration tests. The frontend uses Next.js and TypeScript. The application is still in development.
+A business workspace for CRM, projects, invoices and AI-assisted task proposals. Organization-scoped queries and composite foreign keys protect tenant-owned relationships. Task proposals require approval before they can be executed.
 
-[Architecture](https://github.com/stefankabasaj/White-Cat/blob/HEAD/docs/ARCHITECTURE.md) · [Development status](https://github.com/stefankabasaj/White-Cat/blob/HEAD/docs/STATUS.md)
+[Architecture](https://github.com/stefankabasaj/White-Cat/blob/HEAD/docs/ARCHITECTURE.md) · [Database model](https://github.com/stefankabasaj/White-Cat/blob/HEAD/docs/DATABASE.md) · [CI](https://github.com/stefankabasaj/White-Cat/actions)
 
-## Tools I use
-
-Java · Spring Boot · Spring Security · PostgreSQL · Flyway · Redis · Kafka · Docker · Maven · JUnit
-
-I also work with TypeScript and Next.js when a project needs a frontend.
+Both projects are available for local review with Docker Compose. They are development-stage applications, not hosted production services.
 
 ## Background
 
-Alongside software, I'm finishing my degree at the University of Memphis, with concentrations in Business and Information Technology. Tennis is still a big part of my life.
+I'm completing a Bachelor of Professional Studies at the University of Memphis, with concentrations in Business and Information Technology. Before that, I played NCAA Division I tennis at Sacramento State.
 
-You can find more about my work and how to contact me at [stefankabasaj.me](https://stefankabasaj.me).
+[Personal website](https://stefankabasaj.me)
