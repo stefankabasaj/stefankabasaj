@@ -1,33 +1,33 @@
 # Stefan Kabasaj
 
-Backend engineer working with Java, Spring Boot and PostgreSQL. I build software for tennis clubs, business teams and students.
+I'm a backend engineer. Most of my work here is in Java, Spring Boot and PostgreSQL.
 
 [Portfolio](https://stefankabasaj.me) · [GitHub repositories](https://github.com/stefankabasaj?tab=repositories)
 
 ## Projects
 
+You can run Courtly and White Cat OS locally with Docker Compose.
+
 ### [Courtly](https://github.com/stefankabasaj/Courtly)
 
-A tennis court booking API built around a domain I know from competitive tennis. PostgreSQL exclusion constraints prevent overlapping reservations; row locks serialize simulated payment attempts. A transactional outbox sends booking events to Kafka, and a separate service delivers notification emails.
+I built Courtly around a problem I know from playing competitive tennis. Two players see the same open court and both try to book it. Who gets the slot?
+
+Courtly lets PostgreSQL settle it. An exclusion constraint prevents overlapping bookings on the same court, even when different API instances handle the two requests.
 
 [Architecture](https://github.com/stefankabasaj/Courtly/blob/main/Courtly/docs/architecture.md) · [Database model](https://github.com/stefankabasaj/Courtly/blob/main/Courtly/docs/database.md) · [CI](https://github.com/stefankabasaj/Courtly/actions)
 
 ### [White Cat OS](https://github.com/stefankabasaj/White-Cat)
 
-A business workspace for CRM, projects, invoices and AI-assisted task proposals. Organization-scoped queries and composite foreign keys protect tenant-owned relationships. Task proposals require approval before they can be executed.
+I built White Cat OS for agencies that manage client work and billing in one place. When an invoice goes overdue, the app can create a follow-up task for the team. Tasks suggested by the AI assistant need someone's approval first.
 
 [Architecture](https://github.com/stefankabasaj/White-Cat/blob/HEAD/docs/ARCHITECTURE.md) · [Database model](https://github.com/stefankabasaj/White-Cat/blob/HEAD/docs/DATABASE.md) · [CI](https://github.com/stefankabasaj/White-Cat/actions)
 
-### Knowra
+### Knowra · Private repository
 
-A study platform that lets students ask questions about course PDFs and check answers against the original passages. Students can turn their notes into flashcards, review them with spaced repetition and practice under timed exam conditions. The Spring Boot API uses PostgreSQL with pgvector and serves both a Next.js web app and a React Native mobile app.
+With Knowra, I wanted students to be able to check an AI tutor's answers against their own course material. Upload a PDF, ask a question and follow the references back to the passages the tutor used.
 
-*Private repository.*
-
-Courtly and White Cat OS are available for local review with Docker Compose. Both are in development.
+Students can also review flashcards on their phones or take a timed practice exam on the web.
 
 ## Background
 
-I'm completing a Bachelor of Professional Studies at the University of Memphis, with concentrations in Business and Information Technology. Before that, I played NCAA Division I tennis at Sacramento State.
-
-[Personal website](https://stefankabasaj.me)
+I played NCAA Division I tennis at Sacramento State. I'm finishing my Bachelor of Professional Studies at the University of Memphis, where I study Business and Information Technology.
