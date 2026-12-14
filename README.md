@@ -1,6 +1,6 @@
 # Stefan Kabasaj
 
-Backend engineer working with Java, Spring Boot and PostgreSQL. My public projects cover two domains: tennis reservations and business operations.
+Backend engineer working with Java, Spring Boot and PostgreSQL. I build software for tennis clubs, business teams and students.
 
 [Portfolio](https://stefankabasaj.me) · [GitHub repositories](https://github.com/stefankabasaj?tab=repositories)
 
@@ -18,7 +18,13 @@ A business workspace for CRM, projects, invoices and AI-assisted task proposals.
 
 [Architecture](https://github.com/stefankabasaj/White-Cat/blob/HEAD/docs/ARCHITECTURE.md) · [Database model](https://github.com/stefankabasaj/White-Cat/blob/HEAD/docs/DATABASE.md) · [CI](https://github.com/stefankabasaj/White-Cat/actions)
 
-Both projects are available for local review with Docker Compose. They are development-stage applications, not hosted production services.
+### Knowra
+
+A study platform that lets students ask questions about course PDFs and check answers against the original passages. Students can turn their notes into flashcards, review them with spaced repetition and practice under timed exam conditions. The Spring Boot API uses PostgreSQL with pgvector and serves both a Next.js web app and a React Native mobile app.
+
+*Private repository.*
+
+Courtly and White Cat OS are available for local review with Docker Compose. Both are in development.
 
 ## Background
 
